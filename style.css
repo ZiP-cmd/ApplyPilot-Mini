@@ -1,0 +1,103 @@
+
+/* =================================
+   ApplyPilot Mini
+   Global Styles
+================================= */
+
+:root {
+    --background: #101522;
+    --surface: #1a2233;
+    --surface-light: #242e42;
+    --primary: #8299ff;
+    --text: #f4f6fc;
+    --muted: #9ba8bd;
+    --border: #303b50;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 24px;
+}
+
+/* Header */
+
+header {
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Main Dashboard */
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#dashboard h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+#dashboard > p {
+    color: var(--muted);
+    margin-bottom: 24px;
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.stat-card h3 {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* Mobile Layout */
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 16px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
